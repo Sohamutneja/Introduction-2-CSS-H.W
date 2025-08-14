@@ -1,0 +1,23 @@
+h2 {
+    background-color: black;
+    color: gold;
+    width: fit-content;
+    height: fit-content;
+}
+
+#C {
+    font-size: 20px;
+    font-style: italic;
+}
+
+#W {
+    color: green;
+    background-color: lightgoldenrodyellow;
+    height: fit-content;
+    width: fit-content;
+}
+
+.A {
+    color: blue;
+    font-family: 'Courier New', Courier, monospace;
+}
